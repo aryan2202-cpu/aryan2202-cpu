@@ -1,87 +1,103 @@
-# `> aryan.exe` 🖥️
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00E676&width=600&lines=while(alive)+%7B+solve();+learn();+repeat%3B+%7D;Debugging+code+and+myself.;WA+today%2C+AC+tomorrow." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=230&section=header&text=ARYAN%20VERMA&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=C%2B%2B%20%7C%20DSA%20%7C%20Competitive%20Programming&descAlignY=60&descSize=20" />
 
-<img src="https://komarev.com/ghpvc/?username=aryan2202-cpu&label=Profile+views&color=00c853&style=flat" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=700&color=FF4D6D&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Aryan+%F0%9F%91%8B;2nd+year+CSE+%40+IIIT+Bhubaneswar;Solving+problems+in+C%2B%2B+every+day;Building+toward+SWE+internships+%F0%9F%9A%80" />
 
----
+<br><br>
 
-### 📟 whoami
+<img src="https://komarev.com/ghpvc/?username=aryan2202-cpu&label=Profile+Views&color=ff4d6d&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/aryan2202-cpu?style=for-the-badge&logo=github&color=7b2ff7" />
 
-<pre>
-#include &lt;bits/stdc++.h&gt;
-using namespace std;
+<br><br>
 
-struct Aryan {
-    string college   = "IIIT Bhubaneswar";
-    string branch    = "Computer Engineering (2029)";
-    string mainLang  = "C++";
-    string grind     = "LeetCode + Codeforces";
-    string goal      = "SWE internship";
-    string status    = "WA today, AC tomorrow";
-};
+<a href="https://www.linkedin.com/in/aryan-verma-58177a2ba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/aryanftw22/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://codeforces.com/profile/noob_user77"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+<a href="https://www.instagram.com/aryannhunyawrr/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
-int main() {
-    Aryan me;
-    cout &lt;&lt; "Still learning. Still solving." &lt;&lt; endl;
-    return 0;
-}
-</pre>
+</div>
 
----
-
-### 🏆 Stats
-
-<table>
-<tr>
-<td>
-
-**LeetCode** `aryanftw22`
-- 300+ problems solved (C++)
-- 100 Days Badge 2026
-- Strong in Arrays, Strings, Two Pointers, DP
-
-</td>
-<td>
-
-**Codeforces** `noob_user77`
-- Learning to think faster under contest pressure
-
-</td>
-</tr>
-</table>
-
-<img src="https://leetcard.jacoocoo.workers.dev/aryanftw22?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="190" />
-
----
-
-### 🧰 Toolbox
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-<details>
-<summary><b>🌱 Currently learning (click to open)</b></summary>
 <br>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+## 🔥 About Me
 
-</details>
+<img align="right" height="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
----
+- 🎓 2nd-year B.Tech Computer Engineering @ **IIIT Bhubaneswar** (2029)
+- 💻 Competitive programmer, all in **C++**
+- 🧩 300+ LeetCode problems solved, 100 Days Badge 2026
+- 🌱 Learning web dev from scratch
+- 🎯 Aiming for a **SWE internship**
+- 🏠 From Jabalpur, living in Bhubaneswar
+- ⚡ Fun fact: not touching any grass
 
-### 🚀 Featured work
+<br><br>
 
-<table>
-<tr>
-<td><a href="https://github.com/aryan2202-cpu/myredis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=myredis&theme=github_dark&hide_border=true" /></a></td>
-<td><a href="https://github.com/aryan2202-cpu/scamshield-india"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=scamshield-india&theme=github_dark&hide_border=true" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/aryan2202-cpu/LEETCODE--solution"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=LEETCODE--solution&theme=github_dark&hide_border=true" /></a></td>
-<td><a href="https://github.com/aryan2202-cpu/SignCall">
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode,js,react,nodejs,mongodb&perline=8" />
+
+<sub>C++ is my main language. JS, React, Node and MongoDB are what I'm learning right now.</sub>
+
+</div>
+
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=aryan2202-cpu&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan2202-cpu&layout=compact&theme=radical&hide_border=true" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=aryan2202-cpu&theme=radical&hide_border=true" />
+
+</div>
+
+<br>
+
+## 🧠 LeetCode
+
+<div align="center">
+
+<img height="200" src="https://leetcard.jacoocoo.workers.dev/aryanftw22?theme=dark&font=Fira%20Code&ext=heatmap" />
+
+</div>
+
+<br>
+
+## 🚀 Projects
+
+<div align="center">
+
+<a href="https://github.com/aryan2202-cpu/myredis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=myredis&theme=radical&hide_border=true" /></a>
+<a href="https://github.com/aryan2202-cpu/scamshield-india"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=scamshield-india&theme=radical&hide_border=true" /></a>
+<a href="https://github.com/aryan2202-cpu/LEETCODE--solution"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=LEETCODE--solution&theme=radical&hide_border=true" /></a>
+<a href="https://github.com/aryan2202-cpu/SignCall"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aryan2202-cpu&repo=SignCall&theme=radical&hide_border=true" /></a>
+
+</div>
+
+<br>
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=aryan2202-cpu&theme=radical&no-frame=true&no-bg=true&row=1&column=7" />
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryan2202-cpu&theme=react-dark&hide_border=true&area=true&color=ff4d6d&line=7b2ff7&point=ffffff" />
+
+<br>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" />
